@@ -1,0 +1,592 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		09B856112EE7BD5F00680E02 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09B855F72EE7BD5D00680E02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 09B855FE2EE7BD5D00680E02;
+			remoteInfo = "Amrita-Henna-IOS";
+		};
+		09B8561B2EE7BD5F00680E02 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 09B855F72EE7BD5D00680E02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 09B855FE2EE7BD5D00680E02;
+			remoteInfo = "Amrita-Henna-IOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		09B855FF2EE7BD5D00680E02 /* Amrita-Henna-IOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Amrita-Henna-IOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		09B856102EE7BD5F00680E02 /* Amrita-Henna-IOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Amrita-Henna-IOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		09B8561A2EE7BD5F00680E02 /* Amrita-Henna-IOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Amrita-Henna-IOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		09B856222EE7BD5F00680E02 /* Exceptions for "Amrita-Henna-IOS" folder in "Amrita-Henna-IOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 09B855FE2EE7BD5D00680E02 /* Amrita-Henna-IOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		09B856012EE7BD5D00680E02 /* Amrita-Henna-IOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				09B856222EE7BD5F00680E02 /* Exceptions for "Amrita-Henna-IOS" folder in "Amrita-Henna-IOS" target */,
+			);
+			path = "Amrita-Henna-IOS";
+			sourceTree = "<group>";
+		};
+		09B856132EE7BD5F00680E02 /* Amrita-Henna-IOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Amrita-Henna-IOSTests";
+			sourceTree = "<group>";
+		};
+		09B8561D2EE7BD5F00680E02 /* Amrita-Henna-IOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Amrita-Henna-IOSUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		09B855FC2EE7BD5D00680E02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09B8560D2EE7BD5F00680E02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09B856172EE7BD5F00680E02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		09B855F62EE7BD5D00680E02 = {
+			isa = PBXGroup;
+			children = (
+				09B856012EE7BD5D00680E02 /* Amrita-Henna-IOS */,
+				09B856132EE7BD5F00680E02 /* Amrita-Henna-IOSTests */,
+				09B8561D2EE7BD5F00680E02 /* Amrita-Henna-IOSUITests */,
+				09B856002EE7BD5D00680E02 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		09B856002EE7BD5D00680E02 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				09B855FF2EE7BD5D00680E02 /* Amrita-Henna-IOS.app */,
+				09B856102EE7BD5F00680E02 /* Amrita-Henna-IOSTests.xctest */,
+				09B8561A2EE7BD5F00680E02 /* Amrita-Henna-IOSUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		09B855FE2EE7BD5D00680E02 /* Amrita-Henna-IOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09B856232EE7BD5F00680E02 /* Build configuration list for PBXNativeTarget "Amrita-Henna-IOS" */;
+			buildPhases = (
+				09B855FB2EE7BD5D00680E02 /* Sources */,
+				09B855FC2EE7BD5D00680E02 /* Frameworks */,
+				09B855FD2EE7BD5D00680E02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				09B856012EE7BD5D00680E02 /* Amrita-Henna-IOS */,
+			);
+			name = "Amrita-Henna-IOS";
+			packageProductDependencies = (
+			);
+			productName = "Amrita-Henna-IOS";
+			productReference = 09B855FF2EE7BD5D00680E02 /* Amrita-Henna-IOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		09B8560F2EE7BD5F00680E02 /* Amrita-Henna-IOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09B856282EE7BD5F00680E02 /* Build configuration list for PBXNativeTarget "Amrita-Henna-IOSTests" */;
+			buildPhases = (
+				09B8560C2EE7BD5F00680E02 /* Sources */,
+				09B8560D2EE7BD5F00680E02 /* Frameworks */,
+				09B8560E2EE7BD5F00680E02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09B856122EE7BD5F00680E02 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				09B856132EE7BD5F00680E02 /* Amrita-Henna-IOSTests */,
+			);
+			name = "Amrita-Henna-IOSTests";
+			packageProductDependencies = (
+			);
+			productName = "Amrita-Henna-IOSTests";
+			productReference = 09B856102EE7BD5F00680E02 /* Amrita-Henna-IOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		09B856192EE7BD5F00680E02 /* Amrita-Henna-IOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09B8562B2EE7BD5F00680E02 /* Build configuration list for PBXNativeTarget "Amrita-Henna-IOSUITests" */;
+			buildPhases = (
+				09B856162EE7BD5F00680E02 /* Sources */,
+				09B856172EE7BD5F00680E02 /* Frameworks */,
+				09B856182EE7BD5F00680E02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09B8561C2EE7BD5F00680E02 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				09B8561D2EE7BD5F00680E02 /* Amrita-Henna-IOSUITests */,
+			);
+			name = "Amrita-Henna-IOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "Amrita-Henna-IOSUITests";
+			productReference = 09B8561A2EE7BD5F00680E02 /* Amrita-Henna-IOSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		09B855F72EE7BD5D00680E02 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2610;
+				LastUpgradeCheck = 2610;
+				TargetAttributes = {
+					09B855FE2EE7BD5D00680E02 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
+					09B8560F2EE7BD5F00680E02 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 09B855FE2EE7BD5D00680E02;
+					};
+					09B856192EE7BD5F00680E02 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 09B855FE2EE7BD5D00680E02;
+					};
+				};
+			};
+			buildConfigurationList = 09B855FA2EE7BD5D00680E02 /* Build configuration list for PBXProject "Amrita-Henna-IOS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 09B855F62EE7BD5D00680E02;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 09B856002EE7BD5D00680E02 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				09B855FE2EE7BD5D00680E02 /* Amrita-Henna-IOS */,
+				09B8560F2EE7BD5F00680E02 /* Amrita-Henna-IOSTests */,
+				09B856192EE7BD5F00680E02 /* Amrita-Henna-IOSUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		09B855FD2EE7BD5D00680E02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09B8560E2EE7BD5F00680E02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09B856182EE7BD5F00680E02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		09B855FB2EE7BD5D00680E02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09B8560C2EE7BD5F00680E02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		09B856162EE7BD5F00680E02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09B856122EE7BD5F00680E02 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09B855FE2EE7BD5D00680E02 /* Amrita-Henna-IOS */;
+			targetProxy = 09B856112EE7BD5F00680E02 /* PBXContainerItemProxy */;
+		};
+		09B8561C2EE7BD5F00680E02 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 09B855FE2EE7BD5D00680E02 /* Amrita-Henna-IOS */;
+			targetProxy = 09B8561B2EE7BD5F00680E02 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		09B856242EE7BD5F00680E02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Amrita-Henna-IOS/Amrita_Henna_IOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Amrita-Henna-IOS/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AH.Amrita-Henna-IOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		09B856252EE7BD5F00680E02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Amrita-Henna-IOS/Amrita_Henna_IOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Amrita-Henna-IOS/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AH.Amrita-Henna-IOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		09B856262EE7BD5F00680E02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		09B856272EE7BD5F00680E02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		09B856292EE7BD5F00680E02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AH.Amrita-Henna-IOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Amrita-Henna-IOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Amrita-Henna-IOS";
+			};
+			name = Debug;
+		};
+		09B8562A2EE7BD5F00680E02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AH.Amrita-Henna-IOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Amrita-Henna-IOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Amrita-Henna-IOS";
+			};
+			name = Release;
+		};
+		09B8562C2EE7BD5F00680E02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AH.Amrita-Henna-IOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Amrita-Henna-IOS";
+			};
+			name = Debug;
+		};
+		09B8562D2EE7BD5F00680E02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AH.Amrita-Henna-IOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Amrita-Henna-IOS";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09B855FA2EE7BD5D00680E02 /* Build configuration list for PBXProject "Amrita-Henna-IOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09B856262EE7BD5F00680E02 /* Debug */,
+				09B856272EE7BD5F00680E02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09B856232EE7BD5F00680E02 /* Build configuration list for PBXNativeTarget "Amrita-Henna-IOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09B856242EE7BD5F00680E02 /* Debug */,
+				09B856252EE7BD5F00680E02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09B856282EE7BD5F00680E02 /* Build configuration list for PBXNativeTarget "Amrita-Henna-IOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09B856292EE7BD5F00680E02 /* Debug */,
+				09B8562A2EE7BD5F00680E02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		09B8562B2EE7BD5F00680E02 /* Build configuration list for PBXNativeTarget "Amrita-Henna-IOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09B8562C2EE7BD5F00680E02 /* Debug */,
+				09B8562D2EE7BD5F00680E02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 09B855F72EE7BD5D00680E02 /* Project object */;
+}
