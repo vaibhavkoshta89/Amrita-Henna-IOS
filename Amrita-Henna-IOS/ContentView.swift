@@ -6,56 +6,49 @@
 //
 
 import SwiftUI
-import SwiftData
 
 struct ContentView: View {
-    @Environment(\.modelContext) private var modelContext
-    @Query private var items: [Item]
-
     var body: some View {
-        NavigationSplitView {
-            List {
-                ForEach(items) { item in
-                    NavigationLink {
-                        Text("Item at \(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))")
-                    } label: {
-                        Text(item.timestamp, format: Date.FormatStyle(date: .numeric, time: .standard))
-                    }
+        TabView {
+            HomeView()
+                .tabItem {
+                    Label("Home", systemImage: "house.fill")
                 }
-                .onDelete(perform: deleteItems)
-            }
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    EditButton()
-                }
-                ToolbarItem {
-                    Button(action: addItem) {
-                        Label("Add Item", systemImage: "plus")
-                    }
-                }
-            }
-        } detail: {
-            Text("Select an item")
-        }
-    }
 
-    private func addItem() {
-        withAnimation {
-            let newItem = Item(timestamp: Date())
-            modelContext.insert(newItem)
-        }
-    }
+            PortfolioView()
+                .tabItem {
+                    Label("Portfolio", systemImage: "photo.stack.fill")
+                }
 
-    private func deleteItems(offsets: IndexSet) {
-        withAnimation {
-            for index in offsets {
-                modelContext.delete(items[index])
-            }
+            ServicesView()
+                .tabItem {
+                    Label("Services", systemImage: "list.bullet.clipboard.fill")
+                }
+
+            VideosView()
+                .tabItem {
+                    Label("Videos", systemImage: "play.rectangle.fill")
+                }
+
+            AboutView()
+                .tabItem {
+                    Label("About", systemImage: "person.circle.fill")
+                }
+
+            ContactView()
+                .tabItem {
+                    Label("Contact", systemImage: "phone.fill")
+                }
+
+            MyAppointmentsView()
+                .tabItem {
+                    Label("My Appointments", systemImage: "calendar.badge.clock")
+                }
         }
+        .accentColor(.orange)
     }
 }
 
 #Preview {
     ContentView()
-        .modelContainer(for: Item.self, inMemory: true)
 }

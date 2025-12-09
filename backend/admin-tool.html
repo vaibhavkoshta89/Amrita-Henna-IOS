@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrita Henna - Appointment Manager</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #fff5f0 0%, #ffe5d9 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tab {
+            padding: 12px 24px;
+            background: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .tab:hover {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .tab.active {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .tab-content {
+            display: none;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #ff6b35;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            background: #ff6b35;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,107,53,0.3);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+        }
+
+        .btn-danger:hover {
+            background: #c82333;
+        }
+
+        .appointment-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .appointment-card {
+            padding: 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            transition: all 0.3s;
+        }
+
+        .appointment-card:hover {
+            border-color: #ff6b35;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .appointment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .status-badge {
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .status-pending { background: #fff3cd; color: #856404; }
+        .status-confirmed { background: #d4edda; color: #155724; }
+        .status-completed { background: #cce5ff; color: #004085; }
+        .status-cancelled { background: #f8d7da; color: #721c24; }
+
+        .appointment-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #666;
+        }
+
+        .alert {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .api-config {
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .api-config input {
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Amrita Henna Appointment Manager</h1>
+            <p class="subtitle">Manage customer appointments and bookings</p>
+        </header>
+
+        <div class="api-config">
+            <label for="apiUrl">Backend API URL:</label>
+            <input type="text" id="apiUrl" value="http://localhost:3000" placeholder="http://localhost:3000">
+            <small style="display: block; margin-top: 5px; color: #666;">Change this to your deployed backend URL in production</small>
+        </div>
+
+        <div id="alertContainer"></div>
+
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('create')">📝 Create Appointment</button>
+            <button class="tab" onclick="showTab('list')">📋 View All</button>
+        </div>
+
+        <!-- Create Appointment Tab -->
+        <div id="create" class="tab-content active">
+            <h2 style="margin-bottom: 20px;">Create New Appointment</h2>
+            <form id="createForm">
+                <div class="info-grid">
+                    <div class="form-group">
+                        <label for="customerName">Customer Name *</label>
+                        <input type="text" id="customerName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="serviceType">Service Type *</label>
+                        <select id="serviceType" required>
+                            <option value="Bridal Henna">Bridal Henna</option>
+                            <option value="Wedding Henna Party">Wedding Henna Party</option>
+                            <option value="Individual Appointment">Individual Appointment</option>
+                            <option value="Jagua Tattoo">Jagua Tattoo</option>
+                            <option value="Other Henna Party">Other Henna Party</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Date *</label>
+                        <input type="date" id="appointmentDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Time *</label>
+                        <input type="time" id="appointmentTime" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Location *</label>
+                        <input type="text" id="location" value="Orlando, FL" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="Pending">Pending</option>
+                            <option value="Confirmed" selected>Confirmed</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Cancelled">Cancelled</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="totalPrice">Total Price</label>
+                        <input type="text" id="totalPrice" placeholder="$300">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estimatedDuration">Estimated Duration</label>
+                        <input type="text" id="estimatedDuration" placeholder="3-4 hours">
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="depositPaid"> Deposit Paid
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="designPreferences">Design Preferences</label>
+                    <textarea id="designPreferences" placeholder="Traditional Indian bridal design with peacock motifs..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" placeholder="Any special requirements or notes..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">✨ Create Appointment</button>
+            </form>
+        </div>
+
+        <!-- List Appointments Tab -->
+        <div id="list" class="tab-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h2>All Appointments (<span id="appointmentCount">0</span>)</h2>
+                <button class="btn btn-secondary" onclick="loadAppointments()">🔄 Refresh</button>
+            </div>
+            <div id="appointmentList" class="appointment-list">
+                <p style="color: #666;">Click refresh to load appointments...</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = () => document.getElementById('apiUrl').value;
+
+        function showTab(tabName) {
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            event.target.classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+
+            if (tabName === 'list') {
+                loadAppointments();
+            }
+        }
+
+        function showAlert(message, type = 'success') {
+            const alertContainer = document.getElementById('alertContainer');
+            alertContainer.innerHTML = `
+                <div class="alert alert-${type}">
+                    ${message}
+                </div>
+            `;
+            setTimeout(() => {
+                alertContainer.innerHTML = '';
+            }, 5000);
+        }
+
+        document.getElementById('createForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = {
+                customerName: document.getElementById('customerName').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                serviceType: document.getElementById('serviceType').value,
+                appointmentDate: new Date(document.getElementById('appointmentDate').value + 'T00:00:00').toISOString(),
+                appointmentTime: document.getElementById('appointmentTime').value,
+                location: document.getElementById('location').value,
+                status: document.getElementById('status').value,
+                totalPrice: document.getElementById('totalPrice').value || null,
+                depositPaid: document.getElementById('depositPaid').checked,
+                designPreferences: document.getElementById('designPreferences').value || null,
+                estimatedDuration: document.getElementById('estimatedDuration').value || null,
+                notes: document.getElementById('notes').value || null
+            };
+
+            try {
+                const response = await fetch(`${API_URL()}/api/appointments`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    showAlert(`✅ Appointment created! Booking Code: ${data.appointment.id}`, 'success');
+                    document.getElementById('createForm').reset();
+                } else {
+                    showAlert(`❌ Error: ${data.message || data.error}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`❌ Failed to create appointment: ${error.message}`, 'error');
+            }
+        });
+
+        async function loadAppointments() {
+            const listContainer = document.getElementById('appointmentList');
+            listContainer.innerHTML = '<p style="color: #666;">Loading...</p>';
+
+            try {
+                const response = await fetch(`${API_URL()}/api/appointments`);
+                const data = await response.json();
+
+                document.getElementById('appointmentCount').textContent = data.count;
+
+                if (data.appointments.length === 0) {
+                    listContainer.innerHTML = '<p style="color: #666;">No appointments found. Create one using the form above!</p>';
+                    return;
+                }
+
+                listContainer.innerHTML = data.appointments.map(apt => `
+                    <div class="appointment-card">
+                        <div class="appointment-header">
+                            <h3>${apt.customerName}</h3>
+                            <span class="status-badge status-${apt.status.toLowerCase()}">${apt.status}</span>
+                        </div>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="info-label">📧 Email:</span>
+                                <span>${apt.email}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">📱 Phone:</span>
+                                <span>${apt.phone}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">✨ Service:</span>
+                                <span>${apt.serviceType}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">📅 Date:</span>
+                                <span>${new Date(apt.appointmentDate).toLocaleDateString()}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">🕒 Time:</span>
+                                <span>${apt.appointmentTime}</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">📍 Location:</span>
+                                <span>${apt.location}</span>
+                            </div>
+                            ${apt.totalPrice ? `
+                            <div class="info-item">
+                                <span class="info-label">💰 Price:</span>
+                                <span>${apt.totalPrice}</span>
+                            </div>
+                            ` : ''}
+                            <div class="info-item">
+                                <span class="info-label">🔖 Booking Code:</span>
+                                <span><strong>${apt.id}</strong></span>
+                            </div>
+                        </div>
+                        ${apt.notes ? `<p style="margin-top: 15px; padding: 10px; background: #f8f9fa; border-radius: 8px;"><strong>Notes:</strong> ${apt.notes}</p>` : ''}
+                        <div class="appointment-actions">
+                            <button class="btn btn-secondary" onclick="updateStatus('${apt.id}')">Update Status</button>
+                            <button class="btn btn-danger" onclick="deleteAppointment('${apt.id}')">Delete</button>
+                        </div>
+                    </div>
+                `).join('');
+            } catch (error) {
+                listContainer.innerHTML = `<p style="color: #dc3545;">❌ Error loading appointments: ${error.message}</p>`;
+            }
+        }
+
+        async function updateStatus(id) {
+            const newStatus = prompt('Enter new status (Pending, Confirmed, Completed, Cancelled):');
+            if (!newStatus) return;
+
+            try {
+                const response = await fetch(`${API_URL()}/api/appointments/${id}`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ status: newStatus })
+                });
+
+                if (response.ok) {
+                    showAlert('✅ Status updated successfully!', 'success');
+                    loadAppointments();
+                } else {
+                    const data = await response.json();
+                    showAlert(`❌ Error: ${data.message || data.error}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`❌ Failed to update: ${error.message}`, 'error');
+            }
+        }
+
+        async function deleteAppointment(id) {
+            if (!confirm(`Are you sure you want to delete appointment ${id}?`)) return;
+
+            try {
+                const response = await fetch(`${API_URL()}/api/appointments/${id}`, {
+                    method: 'DELETE'
+                });
+
+                if (response.ok) {
+                    showAlert('✅ Appointment deleted successfully!', 'success');
+                    loadAppointments();
+                } else {
+                    const data = await response.json();
+                    showAlert(`❌ Error: ${data.message || data.error}`, 'error');
+                }
+            } catch (error) {
+                showAlert(`❌ Failed to delete: ${error.message}`, 'error');
+            }
+        }
+    </script>
+</body>
+</html>
